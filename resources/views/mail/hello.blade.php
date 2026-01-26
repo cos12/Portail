@@ -1,0 +1,1 @@
+Bonjour c'est un email de confirmation d'envoi d'email.

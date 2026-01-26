@@ -1,0 +1,1824 @@
+/* layouts stylesheet */
+
+<style>
+    .btn-toggle {
+        --bs-btn-padding-y: 0.25rem;
+        --bs-btn-padding-x: 0.5rem;
+        --bs-btn-font-size: 0.875rem;
+        --bs-btn-color: #0f3c64ff;
+        --bs-btn-hover-color: #1b5f9aff;
+        --bs-btn-hover-bg: #166dc4ff;
+        --bs-btn-active-color: #212529;
+        --bs-btn-active-bg: #519ce7ff;
+        --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+        --bs-btn-disabled-color: #4174a7ff;
+        --bs-btn-disabled-bg: transparent;
+    }
+    .bg-body-tertiary {
+    --bs-bg-opacity: 1;
+    background-color: rgb(57 109 161) !important;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #0f0000ff;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #4989caff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #113151ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #064788ff!important;
+    }
+    .link-body-emphasis {
+        color: #0a73dcff;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #022e5bff;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #051e36ff!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #881111ff;
+    }
+    .bg-gray-100 {
+        background-color: #245280ff;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #144c85ff;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #0e71b3ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #1f5994ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #2f74b8ff!important;
+    }
+    .link-body-emphasis {
+        color: #212529;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #3f5367ff;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #dee2e6!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #ffffffff;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }  
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #881640ff;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }  
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #0f4174ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #0f4174ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #dee2e6!important;
+    }
+    .link-body-emphasis {
+        color: #212529;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #0f4174ff;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #dee2e6!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #ffffffff;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    } 
+    .collapse:not(.show) {
+        display: none;
+    }
+
+    .border-bottom {
+        border-bottom: 1px solid #dee2e6!important;
+    }
+    .link-body-emphasis {
+        color: #212529;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #4591ddff;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #1774d2ff!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #102055ff;
+    }
+    .bg-gray-100 {
+        background-color: #6094c8ff;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #062545ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #dee2e6!important;
+    }
+    .link-body-emphasis {
+        color: #212529;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #062545ff;
+    }   
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #dee2e6!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #ffffffff;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #dee2e6!important;
+    }
+    .link-body-emphasis {
+        color: #212529;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }   
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #e2e6ea;
+    }
+    .ul {
+        color : #01080fff;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #dee2e6!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #ffffffff;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #0f579eff;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #a0bad4ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #a0bad4ff;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #dee2e6!important;
+    }
+    .link-body-emphasis {
+        color: #212529;
+    }
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #a0bad4ff;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #dee2e6!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #ffffffff;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .min-h-screen {
+        min-height: 100vh;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-900 {
+        background-color: #212529;
+    }
+    .text-gray-900 {
+        color: #212529;
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .btn-toggle-nav a {
+        padding: 0.1875rem 0.5rem;
+        margin-top: 0.125rem;
+        margin-left: 1.25rem;
+    }
+    .btn-toggle-nav a:hover {
+        background-color: #e2e6ea;
+    }
+    .btn-toggle-nav a.active {
+        font-weight: 600;
+    }
+    .btn-toggle::after {
+        width: 0.625em;
+        height: 0.625em;
+        margin-left: 0.255em;
+        content: "";
+        border-right: 0.125em solid currentColor;
+        border-bottom: 0.125em solid currentColor;
+        transform: rotate(45deg);
+    }
+    .btn-toggle[aria-expanded="true"]::after {
+        transform: rotate(135deg);
+    }
+    .collapse:not(.show) {
+        display: none;
+    }
+    .border-bottom {
+        border-bottom: 1px solid #dee2e6!important;
+    }.link-body-emphasis {
+        color: #212529;
+    } 
+    .link-body-emphasis:hover {
+        color: #212529;
+        text-decoration: none;
+    }
+    .text-decoration-none {
+        text-decoration: none!important;
+    }
+    .d-flex {
+        display: flex!important;
+    }
+    .align-items-center {
+        align-items: center!important;
+    }
+    .pb-3 {
+        padding-bottom: 1rem!important;
+    }
+    .mb-3 {
+        margin-bottom: 1rem!important;
+    }
+    .fs-5 {
+        font-size: 1.25rem!important;
+    }
+    .fw-semibold {
+        font-weight: 600!important;
+    }
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+    .ps-0 {
+        padding-left: 0!important;
+    }
+    .mb-1 {
+        margin-bottom: 0.25rem!important;
+    }
+    .d-inline-flex {
+        display: inline-flex!important;
+    }
+    .rounded {
+        border-radius: 0.25rem!important;
+    }
+    .border-0 {
+        border: 0!important;
+    }
+    .btn-toggle:hover, .btn-toggle:focus {
+        background-color: #e2e6ea;
+    }
+    .collapsed {
+        background-color: transparent;
+    }
+    .fw-normal {
+        font-weight: 400!important;
+    }
+    .pb-1 {
+        padding-bottom: 0.25rem!important;
+    }
+    .small {
+        font-size: 0.875em;
+    }
+    .border-top {
+        border-top: 1px solid #dee2e6!important;
+    }
+    .my-3 {
+        margin-top: 1rem!important;
+        margin-bottom: 1rem!important;
+    }
+    .flex-shrink-0 {
+        flex-shrink: 0!important;
+    }
+    .p-3 {
+        padding: 1rem!important;
+    }
+    .bg-white {
+        background-color: #ffffffff;
+    }
+    .bg-gray-100 {
+        background-color: #f8f9fa;
+    }
+    .dark\:bg-gray-800 {
+        background-color: #343a40;
+    }
+    .shadow {
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+    }
+    .max-w-7xl {
+        max-width: 1140px;
+    }
+    .mx-auto {
+        margin-right: auto!important;
+        margin-left: auto!important;
+    }
+    .py-6 {
+        padding-top: 1.5rem!important;
+        padding-bottom: 1.5rem!important;
+    }
+    .px-4 {
+        padding-right: 1.5rem!important;
+        padding-left: 1.5rem!important;
+    }
+    .sm\:px-6 {
+        padding-right: 2rem!important;
+        padding-left: 2rem!important;
+    }
+    .lg\:px-8 {
+        padding-right: 3rem!important;
+        padding-left: 3rem!important;
+    }
+    .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+    .antialiased {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .text-bg-#{$color} {
+    color: color-contrast($value) if($enable-important-utilities, !important, null);
+    background-color: RGBA(var(--#{$prefix}#{$color}-rgb), var(--#{$prefix}bg-opacity, 1)) if($enable-important-utilities, !important, null);
+  }
+}
+</style>
